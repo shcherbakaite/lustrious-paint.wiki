@@ -35,7 +35,7 @@ This user story defines how an artist may create a rough surface
 4. Artist chooses BRDF and incident light conditions and paints in the parameters.
 
 ## Base Classes
-
+Scene - the painting
 Brush
 Point
 Incident
