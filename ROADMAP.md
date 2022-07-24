@@ -34,6 +34,14 @@ This user story defines how an artist may create a rough surface
 3. Artist paints the surface, projecting the stencil and alternating the base normal of the plane
 4. Artist chooses BRDF and incident light conditions and paints in the parameters.
 
+### Shadows
+
+In traditional rendering, a shadow check is performed on secondary or primary bounces to see if the light is visible or not from the surface point. In this application, shadow check is not obvious, since there may be geometry out of view and the surfaces are represented by point clouds. While it may be possible to do a ray marching check, it may be best if the manual shadow control of each light is presented to the artist. 
+
+1. Artists focus on the light, the program displays a ray towards the light.
+2. Artist determines if the ray is intersecting geometry or not from the area he is painting.
+3. If the area seems to be shadowed, he marks the light as shadowed and paints in the area.
+
 ## Base Classes
 Scene - the painting
 Brush
