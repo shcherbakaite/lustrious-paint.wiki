@@ -34,4 +34,8 @@ This user story defines how an artist may create a rough surface
 3. Artist paints the surface, projecting the stencil and alternating the base normal of the plane
 4. Artist chooses BRDF and incident light conditions and paints in the parameters.
 
+## Base Classes
 
+Brush
+Point
+Incident
