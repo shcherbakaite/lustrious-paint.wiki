@@ -1,0 +1,1 @@
+* Painting with BRDFs: in traditional painting, the artist chooses colors manually based on their(artist's) experience. In BRDF painting an artist defines surface and lighting conditions and then the color is computed via the BRDF function. In this way choosing colors is much easier.
